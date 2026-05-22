@@ -1,11 +1,12 @@
 # fzf-zellij
 
+> [!IMPORTANT]
+> **Deprecated:** fzf now officially supports Zellij, so this script is no longer needed. See [junegunn/fzf#4145](https://github.com/junegunn/fzf/pull/4145).
+
 **fzf-zellij** starts [fzf](https://github.com/junegunn/fzf) inside a [Zellij](https://zellij.dev) floating pane in Zellij.
 It’s inspired by and based on [fzf-tmux](https://github.com/junegunn/fzf/blob/master/bin/fzf-tmux).
 
 ![demo](assets/demo.gif)
-
-Since native Zellij support in fzf has not yet been released, I created this script. (cf. [junegunn/fzf#4145](https://github.com/junegunn/fzf/pull/4145))
 
 ## Installation
 
